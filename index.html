@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tharun | Freelance Full-Stack Developer (Java Spring Boot + React + Python)</title>
+    <meta name="description" content="Freelance full-stack developer specializing in Java Spring Boot backends, React.js frontends, and Python. Building job portals, e-commerce stores, admin dashboards for clients.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#0d6efd">
+</head>
+<body>
+    <header class="header">
+        <div class="wrapper">
+            <a href="#hero" class="logo">tharun.dev</a>
+            <nav class="nav" id="nav">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-link letstalk-link">Let's Talk</a>
+            </nav>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="wrapper">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <div class="hero-badge">FREELANCE FULL-STACK DEVELOPER</div>
+                    <h1 class="hero-title">Building Modern Web Applications <span>with Java, React & Python.</span></h1>
+                    <p class="hero-subtitle">
+                        I develop full-stack applications including job portals, e-commerce platforms, and banking systems.
+                        Specializing in Spring Boot, React.js, and Python with clean, secure, and maintainable code.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">Explore My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="avatar initial-avatar">
+                        <span class="avatar-initials">TK</span>
+                    </div>
+                    <div class="avatar-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light" id="about">
+        <div class="wrapper">
+            <span class="section-badge">about</span>
+            <h2 class="section-title">ABOUT ME</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I'm a freelance full-stack developer based in India, with expertise in Java Spring Boot, React.js, and Python.</p>
+                    <p>I enjoy building practical web applications that solve real-world problems for businesses and startups. From job portals that connect employers with candidates to e-commerce platforms that manage products and orders, I focus on creating applications that are reliable, secure, and user-friendly.</p>
+                    <div class="tech-stack">
+                        <span class="tech-item">Java 17</span>
+                        <span class="tech-item">Spring Boot</span>
+                        <span class="tech-item">React.js</span>
+                        <span class="tech-item">Python</span>
+                        <span class="tech-item">MySQL</span>
+                        <span class="tech-item">Spring Security</span>
+                        <span class="tech-item">JWT Authentication</span>
+                    </div>
+                </div>
+                <div class="code-demo">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <pre class="code-block"><code>public class JobApplication {
+    @ManyToOne
+    private Job job;
+
+    @ManyToOne
+    private Candidate candidate;
+
+    private LocalDateTime appliedAt;
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="services">
+        <div class="wrapper">
+            <span class="section-badge">services</span>
+            <h2 class="section-title">What I Can Build for You</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛒</div>
+                    <h3 class="service-title">E-Commerce Websites</h3>
+                    <ul class="service-features">
+                        <li>Product catalogue & inventory management</li>
+                        <li>Shopping cart & checkout functionality</li>
+                        <li>Order management dashboard</li>
+                        <li>Payment gateway integration</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📝</div>
+                    <h3 class="service-title">Job Portals</h3>
+                    <ul class="service-features">
+                        <li>Employer & candidate portals</li>
+                        <li>Job posting system</li>
+                        <li>Application management</li>
+                        <li>Resume-based skill matching</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3 class="service-title">REST APIs</h3>
+                    <ul class="service-features">
+                        <li>Secure Spring Boot APIs</li>
+                        <li>JWT-based authentication</li>
+                        <li>Role-based access control</li>
+                        <li>API documentation with Postman</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3 class="service-title">Admin Dashboards</h3>
+                    <ul class="service-features">
+                        <li>Data visualization & analytics</li>
+                        <li>User and data management</li>
+                        <li>Interactive charts & graphs</li>
+                        <li>Role-based permissions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light" id="projects">
+        <div class="wrapper">
+            <span class="section-badge">projects</span>
+            <h2 class="section-title">Selected Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card project-card--featured">
+                    <img src="assets/images/jobmatrix-screenshot.png" alt="JobMatrix Project" class="project-image">
+                    <div class="project-info">
+                        <span class="project-badge">Job Portal</span>
+                        <h3 class="project-title">JobMatrix</h3>
+                        <p class="project-desc">A full-stack job portal connecting employers with candidates. It enables employers to post and manage job openings while candidates can explore opportunities, submit applications, and track their application status.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java 17</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/tharun-kumar-dev/JobMatrix" class="project-link" target="_blank">code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="assets/images/ecommerce-screenshot.png" alt="E-Commerce Project" class="project-image">
+                    <div class="project-info">
+                        <span class="project-badge">E-commerce</span>
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-desc">A full-stack e-commerce application for managing products, shopping cart, orders, and customer transactions. Features include product management and administrative functionality.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java 17</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/tharun-kumar-dev/E-Commerce" class="project-link" target="_blank">code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="assets/images/netbanking-screenshot.png" alt="Net Banking System Project" class="project-image">
+                    <div class="project-info">
+                        <span class="project-badge">Banking</span>
+                        <h3 class="project-title">Net Banking System</h3>
+                        <p class="project-desc">A comprehensive banking system with account management, fund transfers, and transaction history. Built with Spring Security and JWT-based authentication for enterprise-grade security.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Spring Security</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/tharun-kumar-dev/Tharun-Banking-System" class="project-link" target="_blank">code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="assets/images/onlinebanking-screenshot.png" alt="Online Banking System Project" class="project-image">
+                    <div class="project-info">
+                        <span class="project-badge">Banking</span>
+                        <h3 class="project-title">Online Banking System</h3>
+                        <p class="project-desc">A secure online banking application with user authentication, fund transfers, and transaction history. Built with Spring Security and JWT-based authentication for security.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Spring Security</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/tharun-kumar-dev/Online-Banking-System" class="project-link" target="_blank">code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="testimonials">
+        <div class="wrapper">
+            <span class="section-badge">testimonials</span>
+            <h2 class="section-title">What People Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <blockquote class="testimonial-quote">
+                        Tharun implemented the authentication system flawlessly and maintained detailed documentation throughout the project.
+                    </blockquote>
+                    <cite class="testimonial-author">Prof. R. Kandasamy</cite>
+                    <span class="testimonial-company">Department of Computer Applications</span>
+                </div>
+                <div class="testimonial-card">
+                    <blockquote class="testimonial-quote">
+                        The job portal is well-designed, easy to use, and provides a smooth experience for managing job applications.
+                    </blockquote>
+                    <cite class="testimonial-author">Sathish K.</cite>
+                    <span class="testimonial-company">Job Seeker</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light" id="contact">
+        <div class="wrapper">
+            <span class="section-badge">contact</span>
+            <h2 class="section-title">Let's Build Something Together</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>I'm available for freelance projects. Let's discuss how I can help you achieve your goals.</p>
+                    <div class="contact-item">
+                        <span class="contact-label">email</span>
+                        <a href="mailto:tharunkumar.dev7@gmail.com" class="contact-link">tharunkumar.dev7@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">linkedin</span>
+                        <a href="https://www.linkedin.com/in/tharun-kumar-b634b1356" class="contact-link">linkedin.com/in/tharun-kumar-b634b1356</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">location</span>
+                        <span>India</span>
+                    </div>
+                </div>
+                ```html
+<form class="contact-form" action="https://formspree.io/f/mdezabnj" method="POST">
+
+    <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        required
+        class="form-input"
+    >
+
+    <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required
+        class="form-input"
+    >
+
+    <input
+        type="text"
+        name="subject"
+        placeholder="Subject"
+        required
+        class="form-input"
+    >
+
+    <select name="service" required class="form-select">
+        <option value="" disabled selected>I need help with...</option>
+        <option value="e-commerce">E-Commerce Website</option>
+        <option value="job-portal">Job Portal</option>
+        <option value="api">API Development</option>
+        <option value="dashboard">Dashboard</option>
+        <option value="maintenance">Bug Fixes/Maintenance</option>
+        <option value="other">Other</option>
+    </select>
+
+    <textarea
+        name="message"
+        rows="5"
+        placeholder="Tell me about your project..."
+        required
+        class="form-textarea"
+    ></textarea>
+
+    <button type="submit" class="btn btn-primary">
+        Send Message
+    </button>
+
+</form>
+```
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="wrapper">
+            <div class="footer-content">
+                <div class="footer-navigation">
+                    <a href="#hero" class="footer-nav-link">Home</a>
+                    <a href="#about" class="footer-nav-link">About</a>
+                    <a href="#services" class="footer-nav-link">Services</a>
+                    <a href="#projects" class="footer-nav-link">Projects</a>
+                    <a href="#contact" class="footer-nav-link">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/tharun-kumar-dev" class="footer-social-link" aria-label="GitHub">GitHub</a>
+                    <a href="https://www.linkedin.com/in/tharun-kumar-b634b1356" class="footer-social-link" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="mailto:tharunkumar.dev7@gmail.com" class="footer-social-link" aria-label="Email">Email</a>
+                </div>
+                <p>&copy; 2026 Tharun Kumar. All rights reserved.</p>
+                <a href="mailto:tharunkumar.dev7@gmail.com" class="footer-email">tharunkumar.dev7@gmail.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
